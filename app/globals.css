@@ -1,0 +1,5 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root{color-scheme:dark;--canvas:#0E0E10;--surface:#17171A;--raised:#212126;--paper:#F5F1E8;--overlay:rgba(14,14,16,.72);--primary:#F5F1E8;--muted:#A8A49B;--ink:#0E0E10;--ink-muted:#5C5952;--saffron:#FF7A00;--chili:#E63946;--herb:#2A9D8F;--gold:#C9A227;--error:#FF6B74;--error-ink:#B4232F;--success-ink:#1C6E64;--control:#6E6E78;--control-ink:#85817A}
+body{@apply bg-canvas text-primary font-sans antialiased}
+:focus-visible{outline:2px solid var(--saffron);outline-offset:2px}
+.on-paper :focus-visible{outline-color:var(--ink)}

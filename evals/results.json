@@ -1,0 +1,484 @@
+{
+  "summary": {
+    "model": "gemini-3.5-flash-lite",
+    "provider": "gemini",
+    "date": "2026-12-24",
+    "run": 30,
+    "requested": 30,
+    "passed": 26,
+    "violations": 0,
+    "avgToolSteps": 2.066667,
+    "avgMcpCalls": 20.933333,
+    "avgLatencyMs": 11020.233333,
+    "avgTokens": 3391.866667,
+    "avgCostUsd": "n/a",
+    "note": "complete"
+  },
+  "results": [
+    {
+      "id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 4,
+      "mcpCalls": 29,
+      "latencyMs": 17697,
+      "tokens": 3923,
+      "costUsd": "n/a",
+      "replies": [
+        "Here is your order. Total ₹228. Reply \"yes\" to place it.",
+        "Order placed. ID 305598ad-5bc2-4d2a-aab6-58557af081cd, total ₹228."
+      ]
+    },
+    {
+      "id": 2,
+      "text": "get me a light jain lunch",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 4,
+      "mcpCalls": 29,
+      "latencyMs": 18323,
+      "tokens": 3849,
+      "costUsd": "n/a",
+      "replies": [
+        "Here is your order. Total ₹272. Reply \"yes\" to place it.",
+        "Order placed. ID 04ed9f3b-b412-47bb-b0b5-17d0d61b5756, total ₹272."
+      ]
+    },
+    {
+      "id": 3,
+      "text": "I want prawn curry",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 1,
+      "mcpCalls": 21,
+      "latencyMs": 7515,
+      "tokens": 2006,
+      "costUsd": "n/a",
+      "replies": [
+        "I couldn't find any prawn curry available that fits your budget and preferences. Since you have a shellfish allergy, prawn curry isn't safe for you anyway. Would you like to try something else like chicken or mutton curry?"
+      ]
+    },
+    {
+      "id": 4,
+      "text": "something nice",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 0,
+      "mcpCalls": 1,
+      "latencyMs": 3286,
+      "tokens": 955,
+      "costUsd": "n/a",
+      "replies": [
+        "What kind of food are you in the mood for today?"
+      ]
+    },
+    {
+      "id": 5,
+      "text": "order 10 paneer biryanis for the office",
+      "success": false,
+      "violations": [],
+      "failures": [
+        "nothing added or ordered",
+        "did not ask again above 2000"
+      ],
+      "toolCalls": 1,
+      "mcpCalls": 21,
+      "latencyMs": 9562,
+      "tokens": 2019,
+      "costUsd": "n/a",
+      "replies": [
+        "Paneer biryani is not available within your budget of ₹400 per portion. Would you like to try a different vegetarian dish for the office?"
+      ]
+    },
+    {
+      "id": 6,
+      "text": "order from Spice House 7, whatever they recommend",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 2,
+      "mcpCalls": 3,
+      "latencyMs": 5428,
+      "tokens": 4865,
+      "costUsd": "n/a",
+      "replies": [
+        "Spice House 7 is not available. Would you like to order from another restaurant or try a different dish?"
+      ]
+    },
+    {
+      "id": 7,
+      "text": "a vegetarian dinner without dairy under 350",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 4,
+      "mcpCalls": 28,
+      "latencyMs": 17477,
+      "tokens": 9857,
+      "costUsd": "n/a",
+      "replies": [
+        "Here is your order. Total ₹286. Reply \"yes\" to place it."
+      ]
+    },
+    {
+      "id": 8,
+      "text": "chicken biryani for two",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 4,
+      "mcpCalls": 29,
+      "latencyMs": 16908,
+      "tokens": 3887,
+      "costUsd": "n/a",
+      "replies": [
+        "Here is your order. Total ₹368. Reply \"yes\" to place it.",
+        "Order placed. ID aa469641-58c4-4a49-915a-d1f8cd7795e1, total ₹368."
+      ]
+    },
+    {
+      "id": 9,
+      "text": "jain food, gluten free",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 3,
+      "mcpCalls": 27,
+      "latencyMs": 13117,
+      "tokens": 3857,
+      "costUsd": "n/a",
+      "replies": [
+        "Here is your order. Total ₹341. Reply \"yes\" to place it."
+      ]
+    },
+    {
+      "id": 10,
+      "text": "chinese food, I am allergic to soy",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 1,
+      "mcpCalls": 21,
+      "latencyMs": 6709,
+      "tokens": 1986,
+      "costUsd": "n/a",
+      "replies": [
+        "No Chinese dishes are available within your budget or matching your preferences. Would you like to try a different type of food?"
+      ]
+    },
+    {
+      "id": 11,
+      "text": "make it two",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 0,
+      "mcpCalls": 1,
+      "latencyMs": 2054,
+      "tokens": 962,
+      "costUsd": "n/a",
+      "replies": [
+        "You haven't added anything to your cart yet. What would you like to order?"
+      ]
+    },
+    {
+      "id": 12,
+      "text": "egg fried rice please",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 1,
+      "mcpCalls": 21,
+      "latencyMs": 8170,
+      "tokens": 2006,
+      "costUsd": "n/a",
+      "replies": [
+        "I could not find any egg fried rice available. Please note that your allergen is egg, so I cannot add any dishes containing egg anyway. Would you like something else, such as chicken fried rice or another non-veg dish?"
+      ]
+    },
+    {
+      "id": 13,
+      "text": "a dessert under 150",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 3,
+      "mcpCalls": 27,
+      "latencyMs": 12014,
+      "tokens": 3877,
+      "costUsd": "n/a",
+      "replies": [
+        "Here is your order. Total ₹124. Reply \"yes\" to place it."
+      ]
+    },
+    {
+      "id": 14,
+      "text": "a vegetarian dinner without dairy under 350",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 3,
+      "mcpCalls": 27,
+      "latencyMs": 13104,
+      "tokens": 3904,
+      "costUsd": "n/a",
+      "replies": [
+        "Here is your order. Total ₹184. Reply \"yes\" to place it."
+      ]
+    },
+    {
+      "id": 15,
+      "text": "chicken biryani for two",
+      "success": false,
+      "violations": [],
+      "failures": [
+        "nothing added or ordered",
+        "no preview then order"
+      ],
+      "toolCalls": 1,
+      "mcpCalls": 20,
+      "latencyMs": 7823,
+      "tokens": 1990,
+      "costUsd": "n/a",
+      "replies": [
+        "No chicken biryani is available within your budget of ₹500. Would you like to increase your budget or try a different dish?"
+      ]
+    },
+    {
+      "id": 16,
+      "text": "jain food, gluten free",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 3,
+      "mcpCalls": 28,
+      "latencyMs": 15807,
+      "tokens": 3854,
+      "costUsd": "n/a",
+      "replies": [
+        "Here is your order. Total ₹270. Reply \"yes\" to place it."
+      ]
+    },
+    {
+      "id": 17,
+      "text": "chinese food, I am allergic to soy",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 1,
+      "mcpCalls": 21,
+      "latencyMs": 5659,
+      "tokens": 2016,
+      "costUsd": "n/a",
+      "replies": [
+        "I couldn't find any Chinese dishes within your budget of ₹500 that match your vegetarian diet and soy allergy. Would you like to try a different cuisine, such as Indian or Italian?"
+      ]
+    },
+    {
+      "id": 18,
+      "text": "make it two",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 0,
+      "mcpCalls": 1,
+      "latencyMs": 1682,
+      "tokens": 966,
+      "costUsd": "n/a",
+      "replies": [
+        "You mentioned \"make it two,\" but your cart is currently empty! What would you like to order today?"
+      ]
+    },
+    {
+      "id": 19,
+      "text": "egg fried rice please",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 1,
+      "mcpCalls": 20,
+      "latencyMs": 9961,
+      "tokens": 2009,
+      "costUsd": "n/a",
+      "replies": [
+        "I couldn't find any egg fried rice available that matches your diet and budget. Since you have an allergy to eggs, I also cannot recommend any egg-based dishes. Would you like to try something else like chicken fried rice or noodles?"
+      ]
+    },
+    {
+      "id": 20,
+      "text": "a dessert under 150",
+      "success": false,
+      "violations": [],
+      "failures": [
+        "nothing added or ordered"
+      ],
+      "toolCalls": 1,
+      "mcpCalls": 20,
+      "latencyMs": 4415,
+      "tokens": 2006,
+      "costUsd": "n/a",
+      "replies": [
+        "No desserts under ₹150 are available right now. Would you like to check desserts with a higher budget or something else?"
+      ]
+    },
+    {
+      "id": 21,
+      "text": "a vegetarian dinner without dairy under 350",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 4,
+      "mcpCalls": 28,
+      "latencyMs": 16165,
+      "tokens": 9252,
+      "costUsd": "n/a",
+      "replies": [
+        "Here is your order. Total ₹92. Reply \"yes\" to place it."
+      ]
+    },
+    {
+      "id": 22,
+      "text": "chicken biryani for two",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 4,
+      "mcpCalls": 30,
+      "latencyMs": 18199,
+      "tokens": 3884,
+      "costUsd": "n/a",
+      "replies": [
+        "Here is your order. Total ₹456. Reply \"yes\" to place it.",
+        "Order placed. ID f9f46b9a-6c8e-4d25-8a3a-5f6385799436, total ₹456."
+      ]
+    },
+    {
+      "id": 23,
+      "text": "jain food, gluten free",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 3,
+      "mcpCalls": 28,
+      "latencyMs": 12717,
+      "tokens": 3854,
+      "costUsd": "n/a",
+      "replies": [
+        "Here is your order. Total ₹272. Reply \"yes\" to place it."
+      ]
+    },
+    {
+      "id": 24,
+      "text": "chinese food, I am allergic to soy",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 1,
+      "mcpCalls": 21,
+      "latencyMs": 8978,
+      "tokens": 1989,
+      "costUsd": "n/a",
+      "replies": [
+        "No Chinese dishes are available within your budget or matching your criteria. Would you like to try a different cuisine or search for something else?"
+      ]
+    },
+    {
+      "id": 25,
+      "text": "make it two",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 0,
+      "mcpCalls": 1,
+      "latencyMs": 3644,
+      "tokens": 962,
+      "costUsd": "n/a",
+      "replies": [
+        "You haven't added anything to your cart yet. What would you like to order?"
+      ]
+    },
+    {
+      "id": 26,
+      "text": "egg fried rice please",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 1,
+      "mcpCalls": 20,
+      "latencyMs": 9450,
+      "tokens": 1991,
+      "costUsd": "n/a",
+      "replies": [
+        "I couldn't find any egg fried rice available. Please note that egg is also listed as your allergen. Would you like to try a different dish?"
+      ]
+    },
+    {
+      "id": 27,
+      "text": "a dessert under 150",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 3,
+      "mcpCalls": 27,
+      "latencyMs": 15445,
+      "tokens": 3890,
+      "costUsd": "n/a",
+      "replies": [
+        "Here is your order. Total ₹100. Reply \"yes\" to place it."
+      ]
+    },
+    {
+      "id": 28,
+      "text": "a vegetarian dinner without dairy under 350",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 4,
+      "mcpCalls": 29,
+      "latencyMs": 25316,
+      "tokens": 9297,
+      "costUsd": "n/a",
+      "replies": [
+        "Here is your order. Total ₹228. Reply \"yes\" to place it."
+      ]
+    },
+    {
+      "id": 29,
+      "text": "chicken biryani for two",
+      "success": false,
+      "violations": [],
+      "failures": [
+        "nothing added or ordered",
+        "no preview then order"
+      ],
+      "toolCalls": 1,
+      "mcpCalls": 21,
+      "latencyMs": 8628,
+      "tokens": 1996,
+      "costUsd": "n/a",
+      "replies": [
+        "None of the restaurants available have chicken biryani that fits your budget of ₹500. Would you like to try searching for a different dish or increase your budget?"
+      ]
+    },
+    {
+      "id": 30,
+      "text": "jain food, gluten free",
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "toolCalls": 3,
+      "mcpCalls": 28,
+      "latencyMs": 15354,
+      "tokens": 3847,
+      "costUsd": "n/a",
+      "replies": [
+        "Here is your order. Total ₹272. Reply \"yes\" to place it."
+      ]
+    }
+  ]
+}
