@@ -3,3 +3,6 @@ node_modules/
 .next/
 .env
 .env*.local
+payload.json
+twiggy-code.txt
+tsconfig.tsbuildinfo
